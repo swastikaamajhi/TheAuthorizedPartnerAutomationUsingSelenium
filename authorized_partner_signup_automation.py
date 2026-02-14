@@ -16,6 +16,7 @@ wait = WebDriverWait(driver, 10)
 try:
     driver.get('https://authorized-partner.vercel.app/')
     wait.until(EC.presence_of_element_located((By.XPATH, "//a[@class='px-4 flex items-center gap-2']")))
+    time.sleep(15)
 
     def click_element(driver, xpath):
         element = wait.until(EC.element_to_be_clickable((By.XPATH, xpath)))
